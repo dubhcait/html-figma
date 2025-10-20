@@ -15,7 +15,7 @@
   "author": "",
   "license": "",
   "devDependencies": {
-    "@eslint/js": "^9.37.0",
+    "@eslint/js": "^9.38.0",
     "@figma/eslint-plugin-figma-plugins": "*",
     "@figma/plugin-typings": "^1.118.0",
     "@types/jest": "^30.0.0",
